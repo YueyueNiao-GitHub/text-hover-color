@@ -1,0 +1,18 @@
+{
+  "name": "text-hover-color",
+  "version": "0.1.0",
+  "description": "A tiny React text hover gradient effect.",
+  "type": "module",
+  "license": "MIT",
+  "files": ["src"],
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./styles.css": "./src/text-hover-color.css"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}

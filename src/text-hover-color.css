@@ -1,0 +1,48 @@
+.text-hover-color {
+  --text-hover-color-1: #58c4ff;
+  --text-hover-color-2: #7b7bff;
+  --text-hover-color-3: #b06bff;
+  --text-hover-color-4: #ff6bd6;
+
+  display: inline;
+  color: inherit;
+  text-decoration: none;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.text-hover-color:hover,
+.text-hover-color:focus-visible {
+  background-image: linear-gradient(
+    90deg,
+    var(--text-hover-color-1) 0%,
+    var(--text-hover-color-2) 25%,
+    var(--text-hover-color-3) 50%,
+    var(--text-hover-color-4) 75%,
+    var(--text-hover-color-1) 100%
+  );
+  background-size: 200% 100%;
+  background-position: 0 50%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: text-hover-color-flow 2.4s linear infinite;
+}
+
+@keyframes text-hover-color-flow {
+  from {
+    background-position: 0 50%;
+  }
+
+  to {
+    background-position: 200% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .text-hover-color:hover,
+  .text-hover-color:focus-visible {
+    animation: none;
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "text-hover-color",
+  "title": "Text Hover Color",
+  "description": "悬停文本时，文字变成一条缓慢流动的彩色渐变。",
+  "demoUrl": "https://yueyueniao-github.github.io/text-hover-color/",
+  "sourceUrl": "https://github.com/YueyueNiao-GitHub/text-hover-color",
+  "files": [
+    "src/TextHoverColor.tsx",
+    "src/text-hover-color.css",
+    "README.md"
+  ]
+}
