@@ -4,9 +4,11 @@
 
 ## 使用
 
+把 `src/TextHoverColor.tsx` 和 `src/text-hover-color.css` 复制到你的组件目录，然后按实际路径引用：
+
 ```tsx
-import { TextHoverColor } from "text-hover-color";
-import "text-hover-color/styles.css";
+import { TextHoverColor } from "@/components/TextHoverColor";
+import "@/components/text-hover-color.css";
 
 export function Intro() {
   return <TextHoverColor>设计工程师</TextHoverColor>;
